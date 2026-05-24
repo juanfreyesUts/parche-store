@@ -1,0 +1,17 @@
+{
+  "name": "parche.store",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Tienda premium de perfumes, relojes, gorras y bolsos",
+  "scripts": {
+    "dev": "concurrently -n server,client -c blue,magenta \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix client",
+    "start": "npm run start --prefix server",
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "seed": "npm run seed --prefix server",
+    "images:sync": "npm run images:sync --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

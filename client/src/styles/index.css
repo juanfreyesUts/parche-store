@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-ink-950 text-bone-100 font-sans antialiased;
+    background-image:
+      radial-gradient(circle at 15% 10%, rgba(201, 169, 97, 0.08), transparent 45%),
+      radial-gradient(circle at 85% 90%, rgba(201, 169, 97, 0.05), transparent 50%);
+    background-attachment: fixed;
+  }
+  ::selection {
+    @apply bg-gold-500/40 text-bone-50;
+  }
+}
+
+@layer components {
+  .container-luxe {
+    @apply mx-auto max-w-7xl px-6 lg:px-10;
+  }
+  .eyebrow {
+    @apply text-[11px] uppercase tracking-widest2 text-gold-500;
+  }
+  .headline {
+    @apply font-display font-light text-bone-50 leading-[1.05];
+  }
+  .btn-gold {
+    @apply inline-flex items-center justify-center px-7 py-3 text-sm tracking-[0.18em] uppercase
+           bg-gold-500 text-ink-950 hover:bg-gold-400 transition-colors duration-300
+           border border-gold-500 hover:border-gold-400;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center px-7 py-3 text-sm tracking-[0.18em] uppercase
+           border border-bone-100/30 text-bone-100 hover:border-gold-500 hover:text-gold-500
+           transition-colors duration-300;
+  }
+  .hairline {
+    @apply h-px w-12 bg-gold-500/70;
+  }
+}
